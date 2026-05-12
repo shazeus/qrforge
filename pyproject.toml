@@ -7,7 +7,7 @@ name = "qrforge"
 version = "0.1.0"
 description = "QR code generator and manager CLI — create, style, and save QR codes for URLs, WiFi, contacts, and more."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "shazeus", email = "efeborazan07@gmail.com" }]
 keywords = ["qr", "qrcode", "cli", "generator", "wifi", "vcard", "barcode"]
 classifiers = [
@@ -15,7 +15,7 @@ classifiers = [
     "Environment :: Console",
     "Intended Audience :: Developers",
     "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: MIT License",
+
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",

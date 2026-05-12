@@ -26,7 +26,7 @@
 ## Installation
 
 ```bash
-pip install qrforge --(Not uploaded to PyPi yet!)
+pip install qrforge
 ```
 
 ## Usage
