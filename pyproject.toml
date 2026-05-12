@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=61", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -38,6 +38,9 @@ Repository = "https://github.com/shazeus/qrforge"
 
 [project.scripts]
 qrforge = "qrforge.cli:cli"
+
+[tool.setuptools]
+license-files = []
 
 [tool.setuptools.packages.find]
 where = ["."]
