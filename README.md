@@ -2,10 +2,10 @@
   <h1 align="center">qrforge</h1>
   <p align="center">QR code generator and manager for the terminal.</p>
   <p align="center">
-    <a href="https://pypi.org/project/qrforge/"><img src="https://img.shields.io/pypi/v/qrforge?color=cyan&style=flat-square" alt="PyPI"></a>
-    <a href="https://pypi.org/project/qrforge/"><img src="https://img.shields.io/pypi/pyversions/qrforge?style=flat-square" alt="Python"></a>
-    <a href="https://github.com/shazeus/qrforge/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License"></a>
-    <a href="https://github.com/shazeus/qrforge"><img src="https://img.shields.io/github/stars/shazeus/qrforge?style=flat-square" alt="Stars"></a>
+    <a href="https://pypi.org/project/qrforge/"><img src="https://img.shields.io/pypi/v/qrforge?color=blue&label=PyPI" alt="PyPI"></a>
+    <a href="https://pypi.org/project/qrforge/"><img src="https://img.shields.io/pypi/pyversions/qrforge" alt="Python"></a>
+    <a href="https://github.com/shazeus/qrforge/blob/master/LICENSE"><img src="https://img.shields.io/github/license/shazeus/qrforge" alt="License"></a>
+    <a href="https://github.com/shazeus/qrforge/stargazers"><img src="https://img.shields.io/github/stars/shazeus/qrforge?style=social" alt="Stars"></a>
   </p>
 </p>
 
