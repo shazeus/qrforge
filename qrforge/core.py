@@ -7,8 +7,9 @@ from pathlib import Path
 from typing import Optional
 import qrcode
 from qrcode.image.styledpil import StyledPilImage
+from qrcode.image.styles.colormasks import SolidFillColorMask
 from qrcode.image.styles.moduledrawers import RoundedModuleDrawer, CircleModuleDrawer, SquareModuleDrawer
-from PIL import Image
+from PIL import Image, ImageColor
 
 HISTORY_FILE = Path.home() / ".qrforge" / "history.json"
 
@@ -80,14 +81,16 @@ def save_image(data: str, output: str, style: str = "square", error: str = "M",
     """Save QR code as PNG image."""
     drawer_cls = DRAWERS.get(style, SquareModuleDrawer)
     qr = make_qr(data, error=error)
+    front_rgb = ImageColor.getrgb(fill_color)
+    back_rgb = ImageColor.getrgb(back_color)
+    output_path = Path(output)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
 
     img = qr.make_image(
         image_factory=StyledPilImage,
         module_drawer=drawer_cls(),
-        color_mask=None,
-    )
-    # Re-make with simple colors for fill/back support
-    img = qr.make_image(fill_color=fill_color, back_color=back_color)
+        color_mask=SolidFillColorMask(back_color=back_rgb, front_color=front_rgb),
+    ).convert("RGB")
 
     if logo and os.path.exists(logo):
         img = img.convert("RGB")
@@ -98,7 +101,7 @@ def save_image(data: str, output: str, style: str = "square", error: str = "M",
         pos = ((img_w - logo_size) // 2, (img_h - logo_size) // 2)
         img.paste(logo_img, pos, logo_img)
 
-    img.save(output)
+    img.save(output_path)
 
 
 def wifi_data(ssid: str, password: str, security: str = "WPA", hidden: bool = False) -> str:

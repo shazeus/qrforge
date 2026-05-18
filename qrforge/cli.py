@@ -14,6 +14,7 @@ from qrforge import __version__
 from qrforge import core
 
 console = Console()
+err_console = Console(stderr=True)
 
 
 def version_callback(ctx, param, value):
@@ -88,7 +89,7 @@ def create(data, output, style, error, fill, bg, logo, label, invert):
             console.print(f"[dim]Saved to history as '[bold]{label}[/]'[/]")
 
     except Exception as e:
-        console.print(f"[red]Error:[/] {e}", err=True)
+        err_console.print(f"[red]Error:[/] {e}")
         sys.exit(1)
 
 
@@ -142,7 +143,7 @@ def wifi(ssid, password, security, hidden, output, label):
             console.print(f"[dim]Saved to history as '[bold]{label}[/]'[/]")
 
     except Exception as e:
-        console.print(f"[red]Error:[/] {e}", err=True)
+        err_console.print(f"[red]Error:[/] {e}")
         sys.exit(1)
 
 
@@ -195,7 +196,7 @@ def contact(name, phone, email, org, url, address, output, label):
             console.print(f"[dim]Saved to history as '[bold]{label}[/]'[/]")
 
     except Exception as e:
-        console.print(f"[red]Error:[/] {e}", err=True)
+        err_console.print(f"[red]Error:[/] {e}")
         sys.exit(1)
 
 
@@ -245,7 +246,7 @@ def email(to, subject, body, output, label):
             console.print(f"[dim]Saved to history as '[bold]{label}[/]'[/]")
 
     except Exception as e:
-        console.print(f"[red]Error:[/] {e}", err=True)
+        err_console.print(f"[red]Error:[/] {e}")
         sys.exit(1)
 
 
@@ -293,7 +294,7 @@ def sms(number, message, output, label):
             console.print(f"[dim]Saved to history as '[bold]{label}[/]'[/]")
 
     except Exception as e:
-        console.print(f"[red]Error:[/] {e}", err=True)
+        err_console.print(f"[red]Error:[/] {e}")
         sys.exit(1)
 
 
@@ -342,7 +343,7 @@ def geo(lat, lon, query, output, label):
             console.print(f"[dim]Saved to history as '[bold]{label}[/]'[/]")
 
     except Exception as e:
-        console.print(f"[red]Error:[/] {e}", err=True)
+        err_console.print(f"[red]Error:[/] {e}")
         sys.exit(1)
 
 
